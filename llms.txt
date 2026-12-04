@@ -1,0 +1,9 @@
+# Tokenmetry Debian packages
+
+> Signed APT archive for the Tokenmetry client and self-hosted server for Debian 12, amd64 and arm64.
+
+## Installation
+
+- [Installation guide](https://herakles-analytics.github.io/apt/): APT setup and signing key verification.
+- [APT source configuration](https://herakles-analytics.github.io/apt/tokenmetry.sources): Debian source definition using Signed-By.
+- [Tokenmetry releases](https://github.com/herakles-analytics/tokenmetry/releases): Release artifacts and OpenPGP-signed checksums.

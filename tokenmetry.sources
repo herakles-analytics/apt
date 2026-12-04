@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://herakles-analytics.github.io/apt/
+Suites: bookworm
+Components: main
+Signed-By: /etc/apt/keyrings/tokenmetry-archive.asc

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tokenmetry Debian packages</title>
+  <link rel="describedby" href="llms.txt" type="text/plain">
+  <style>body{font:1rem/1.55 system-ui,sans-serif;max-width:48rem;margin:3rem auto;padding:0 1.25rem}pre{overflow:auto;padding:1rem;background:#efefef;color:#171717}code{overflow-wrap:anywhere}</style>
+</head>
+<body>
+<main>
+<h1>Install Tokenmetry on Debian 12</h1>
+<p>Packages for amd64 and arm64 from Herakles Analytics AB. The client is Apache-2.0 and the self-hosted server is AGPL-3.0-only.</p>
+<h2>Verify the archive signing key</h2>
+<p>Download the <a href="tokenmetry-archive.asc">APT archive public key</a>. Confirm the primary fingerprint is <code>637A840BB7487B66749FE8A381ECC6E7A81B5F65</code> before installing it:</p>
+<pre><code>curl -fSLO https://herakles-analytics.github.io/apt/tokenmetry-archive.asc
+gpg --show-keys --with-fingerprint tokenmetry-archive.asc</code></pre>
+<h2>Add the package source</h2>
+<pre><code>curl -fSLO https://herakles-analytics.github.io/apt/tokenmetry.sources
+sudo install -d -m 755 /etc/apt/keyrings
+sudo install -m 644 tokenmetry-archive.asc /etc/apt/keyrings/tokenmetry-archive.asc
+sudo install -m 644 tokenmetry.sources /etc/apt/sources.list.d/tokenmetry.sources
+sudo apt-get update</code></pre>
+<h2>Install</h2>
+<pre><code>sudo apt-get install tokenmetry
+sudo apt-get install tokenmetry-server</code></pre>
+<p>Install the server package if you are running your own ledger. See the <a href="https://github.com/herakles-analytics/tokenmetry">project documentation</a> for setup and the <a href="https://github.com/herakles-analytics/tokenmetry/releases/tag/tokenmetry-v0.2.0">release</a> for source archives and signed checksums.</p>
+</main>
+</body>
+</html>

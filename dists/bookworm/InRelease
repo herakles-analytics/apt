@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: bookworm
+Components: main
+Date: Fri, 04 Dec 2026 22:26:55 +0000
+Label: Tokenmetry
+Origin: Herakles Analytics AB
+Suite: bookworm
+MD5Sum:
+ d60f1674e3be28facea90465c75a54cf             1228 main/binary-amd64/Packages
+ 54c752efedfd58c4e43b0bab9739d250              645 main/binary-amd64/Packages.gz
+ 5c0fc4a5d1731f7af0acf2e692f36205             1228 main/binary-arm64/Packages
+ 0026ce349af38d431c3f80d0c4bd5339              646 main/binary-arm64/Packages.gz
+SHA1:
+ 3c51baad3f285328cbb4bea30869c8fceb2e48f2             1228 main/binary-amd64/Packages
+ 659d703f99415508ea92838e2d2ea03b1f16e3c0              645 main/binary-amd64/Packages.gz
+ 89b07eb607aeed59c45a33d539dd32823785f917             1228 main/binary-arm64/Packages
+ 32d73838b06213f00929ac0d7e853cdac11f5f55              646 main/binary-arm64/Packages.gz
+SHA256:
+ a3ef56dfa4bec4711943280de91b27ec01cdcdf755d86ccc47510f7c9a7ad875             1228 main/binary-amd64/Packages
+ ac868e04dc113acac9284571bf3db9a63a7007a355a74ce61d43ad9c93173043              645 main/binary-amd64/Packages.gz
+ f17f62ff56c75de5e42600fc32b14f06be533bd97e6c15db38e0fb711510bfdc             1228 main/binary-arm64/Packages
+ 3ea5df75de9d4dccc41eb058ee44a395b80173d37392fca464bf3ead2bc1edf7              646 main/binary-arm64/Packages.gz
+SHA512:
+ 0911d78f974e677e4bd39e37a87874b7b99465a9ccc97c1df60fce57b1b03a5d50f8005417983e3b7e5e9a235fb1e8e175a3f058260cce4400fad1ea312681ec             1228 main/binary-amd64/Packages
+ 45d8722f8e5b6b78ec1c2e54d27c2f183b375c59870daf7f7c0816f5febe80d7d614993fa8dc80f1807bd9985c7b89f44fa464a738d467386958ab32ae50dc9d              645 main/binary-amd64/Packages.gz
+ b54110f157c83e985e47b2be7192da893f5af52db7bd324df2e0196dffe42865b6f384dfce5f7427001a2705f5c1656ed1d73cf0737837dd4c1ae9932856b7c0             1228 main/binary-arm64/Packages
+ 9fc8017d1d2720a1de257ff098c749629ca185ef0db25ebca9462d5be9b4e8d2469f2155333da508c4dc7a707fe68164857ed4a719e6d7e5aa603b907464787e              646 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQRpLlewipGwXfwE788pZ3m6NggNuQUCaxNGjBsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQKWd5ujYIDbnB8gD/dHqmI4tbe6+Ivw5x/5Gm
+E57G3AnEvNzDZ1JI2HeHos0A/R33Ah9Jmiy797ekqSKb1M4Ohn910352h0vyKWOf
+HCQE
+=b42e
+-----END PGP SIGNATURE-----
