@@ -6,4 +6,4 @@
 
 - [Installation guide](https://herakles-analytics.github.io/apt/): APT setup and signing key verification.
 - [APT source configuration](https://herakles-analytics.github.io/apt/tokenmetry.sources): Debian source definition using Signed-By.
-- [Tokenmetry releases](https://github.com/herakles-analytics/tokenmetry/releases): Release artifacts and OpenPGP-signed checksums.
+- [Tokenmetry releases](https://github.com/herakles-analytics/tokenmetry/releases): For manual verification, use the signed checksums for the exact package file.
