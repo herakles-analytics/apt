@@ -1,27 +1,27 @@
 Architectures: amd64 arm64
 Codename: bookworm
 Components: main
-Date: Sat, 05 Dec 2026 12:12:38 +0000
+Date: Mon, 07 Dec 2026 10:19:02 +0000
 Label: Tokenmetry
 Origin: Herakles Analytics AB
 Suite: bookworm
 MD5Sum:
- ccc8d4fafa1451f8a9edbdab0c86ac16             1835 main/binary-amd64/Packages
- baf35ca8e7387d59b4d6b89d8229bb36              825 main/binary-amd64/Packages.gz
- 24bbe25f59013092bb17ef4960dd5690             1835 main/binary-arm64/Packages
- bf8cba0c5bc439c0202bd46c323c5da3              824 main/binary-arm64/Packages.gz
+ ec103f53eb5cbf70e8b15381cc6b7652             2442 main/binary-amd64/Packages
+ a714dcb999248b1ba43d91657e25d863              977 main/binary-amd64/Packages.gz
+ 1981f1f15730ca537869818ef9b4d7fb             2442 main/binary-arm64/Packages
+ a1f4d4a1e7a6402798654b646bd7241a              975 main/binary-arm64/Packages.gz
 SHA1:
- 4df80db68738dd4caeb155adca420ea8ad3bfcab             1835 main/binary-amd64/Packages
- 546cdc01a8bf27a8b25df668d09b84ac75677691              825 main/binary-amd64/Packages.gz
- 2537d926d2fdb28580263741d2d660beb039baa3             1835 main/binary-arm64/Packages
- ac7d4f446d22494f90fd3c46ed5639c1b265ee5e              824 main/binary-arm64/Packages.gz
+ d3f1edc3f7e0f1f1baf78ce5460498697ee5e208             2442 main/binary-amd64/Packages
+ 115f3b60f0e6b0a72a0f915a54c26d501403862e              977 main/binary-amd64/Packages.gz
+ 5d6cfbcdd822c66ab0bb6b199eb4d0afc1ee5543             2442 main/binary-arm64/Packages
+ 4eaf95ea35092832d61dd5ce377c9a8fcb334967              975 main/binary-arm64/Packages.gz
 SHA256:
- e579a25cc1cb36f349781c7fc9a5b772caca823f8bbdf6b5107c8abef57ec8d3             1835 main/binary-amd64/Packages
- f6ec155cf525f81437018a116d996aa342f585dc4655579538476310a97fd164              825 main/binary-amd64/Packages.gz
- 730948c08de4858da0a5b8d75f0aa650cf1ea33a91f7d14f11202c5d27eacac5             1835 main/binary-arm64/Packages
- e0e28c236f9eec0cdb1fcc1b056d10b91aac7b9345f09bf4cc32c37dbcb22a63              824 main/binary-arm64/Packages.gz
+ 82f4d116fe881f1caac3a33732ae7eeb039b68b4b28633c6320571fb14aaf641             2442 main/binary-amd64/Packages
+ c64d8fc84771a530023ae62b1c96cfc98df9946455ca61ce458f3f4807b9e87c              977 main/binary-amd64/Packages.gz
+ 6422907eb976bdb940a597fe7fe50e29b28796c221def88196c7ea7c37395389             2442 main/binary-arm64/Packages
+ d4eb6617a4adb38efca1679ebf69f75009fb35678d19b68f29095ec05f2c22f5              975 main/binary-arm64/Packages.gz
 SHA512:
- 583e03b77ad8f067fc53080cd34f33e8643d7345d0408ce516a367c2eaa85e31cde057b043aa51847bda0fda55b1285abe4873a7c0efb666ce0f8ec4e92c2c3b             1835 main/binary-amd64/Packages
- 130c43d683ebb297eb42ff54c446b0a489ffbd08a991e21fc3145cf4d3382fdca4b066824bf1370ce7f75f51eeddce840c4e9e265082290c445cb8276f579662              825 main/binary-amd64/Packages.gz
- a1bdb49c3bf2f749c7cb40dd477db21447a40e508c9a733f131be87487d5dcbaae82eb7c625b3f37ae09d2a602375023ee8dc959dd75bac63f201019a1144114             1835 main/binary-arm64/Packages
- a12731d0024dcf2a6dd9984d53de982611c9c9a1c29e77e909b854255023d44f74c9bafff5b88266e66ae9b2e9dd85c194132d15846acefd56d2bf6728d0a75b              824 main/binary-arm64/Packages.gz
+ 1e87d0bca3308d0bf13903afa44fac2234e62cc63ed917391d8281925e72a2fb70af6d53d46b9927b671525afe6f0eed7095ca6cd9958b8805c1ae15ba5aad30             2442 main/binary-amd64/Packages
+ a5c4d3b1bace3c028f180380f120e524b754e64bd534e7e80fd1360f30999e153ab2c88e7fd2afedf8c96f6adb9e5178f15fd77a3c0c0bcdc13f0d69937a5715              977 main/binary-amd64/Packages.gz
+ 96095d8f1a3c58d0fb0cf8143fe3b903b3d1c671620741a286758e5e164292c53a58ba3376bcd0f6cec0a3922f79ac37a70f68c21ef06a6c51832eb2ae5cf831             2442 main/binary-arm64/Packages
+ 7abd956ed7b2c2638eac8cf1eddcf372ebb2205318f02f24f30bdee31db6e4d4b86a33044018e23762a6000aa967237dd76f1ceb58a38b2953d2223f34125b38              975 main/binary-arm64/Packages.gz
