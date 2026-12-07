@@ -46,3 +46,19 @@ SHA512: 20d94671d8327743d8d2b51e167817523383b15b80922fe982b558c668a2609029633a3e
 Homepage: https://tokenmetry.eu
 Description: Tokenmetry client for developer-tool usage
 
+Package: tokenmetry
+Architecture: arm64
+Version: 0.2.2
+Priority: optional
+Section: utils
+Maintainer: Herakles Analytics AB
+Depends: libc6 (>= 2.36), libgcc-s1
+Filename: pool/main/tokenmetry_0.2.2_arm64.deb
+Size: 4923432
+MD5sum: 34506140a42daf9e61f313c4cde69960
+SHA1: 1e387414ad00be340fae76eca9b11e2b3d519082
+SHA256: 474c5f39424fef450257ebb91bfc430e64d22d8eeded82c3f0b6be75e5845686
+SHA512: ad2da3b6ba5ca74b9bd5247b608eb688a8f2829acd2443f9eda0bb4fa5508b317af9adb2039bc4068a4311d3f951b1aaf9ffaf091cb7182bef4eb2d7f5b741e2
+Homepage: https://tokenmetry.eu
+Description: Tokenmetry client for developer-tool usage
+
