@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: bookworm
 Components: main
-Date: Mon, 07 Dec 2026 10:19:02 +0000
+Date: Wed, 30 Dec 2026 15:00:00 UTC
 Label: Tokenmetry
 Origin: Herakles Analytics AB
 Suite: bookworm
 MD5Sum:
- ec103f53eb5cbf70e8b15381cc6b7652             2442 main/binary-amd64/Packages
- a714dcb999248b1ba43d91657e25d863              977 main/binary-amd64/Packages.gz
- 1981f1f15730ca537869818ef9b4d7fb             2442 main/binary-arm64/Packages
- a1f4d4a1e7a6402798654b646bd7241a              975 main/binary-arm64/Packages.gz
+ decf4a79167388a5c87c65b38dfc67b2             3687 main/binary-amd64/Packages
+ 4e192804bd4cef2552966d0ae5ff4406             1391 main/binary-amd64/Packages.gz
+ 513d7f9d36e0e3098798adf4eb6f6063             3687 main/binary-arm64/Packages
+ 6897f26ae06406e11c6b5202ed382e90             1385 main/binary-arm64/Packages.gz
 SHA1:
- d3f1edc3f7e0f1f1baf78ce5460498697ee5e208             2442 main/binary-amd64/Packages
- 115f3b60f0e6b0a72a0f915a54c26d501403862e              977 main/binary-amd64/Packages.gz
- 5d6cfbcdd822c66ab0bb6b199eb4d0afc1ee5543             2442 main/binary-arm64/Packages
- 4eaf95ea35092832d61dd5ce377c9a8fcb334967              975 main/binary-arm64/Packages.gz
+ f1b48034555ae9b03d766d5e53c4be2a22de0da1             3687 main/binary-amd64/Packages
+ 08c15e95c75cba9f6acb86d4bb4e4b6bd44e554f             1391 main/binary-amd64/Packages.gz
+ b8cd4f6cd4dabedd40d97590a762a7d058d97f47             3687 main/binary-arm64/Packages
+ a495003c5a4d7663caccd682ae0993b8d89986e6             1385 main/binary-arm64/Packages.gz
 SHA256:
- 82f4d116fe881f1caac3a33732ae7eeb039b68b4b28633c6320571fb14aaf641             2442 main/binary-amd64/Packages
- c64d8fc84771a530023ae62b1c96cfc98df9946455ca61ce458f3f4807b9e87c              977 main/binary-amd64/Packages.gz
- 6422907eb976bdb940a597fe7fe50e29b28796c221def88196c7ea7c37395389             2442 main/binary-arm64/Packages
- d4eb6617a4adb38efca1679ebf69f75009fb35678d19b68f29095ec05f2c22f5              975 main/binary-arm64/Packages.gz
+ ca742b3aa98d1b8bb8b89ca00a942fd14d3d71b1f14a69b70f7d43acca4601c1             3687 main/binary-amd64/Packages
+ 3342254b9984efaa8799cd60062914015e27306ddbaa798c432b02448623d9fe             1391 main/binary-amd64/Packages.gz
+ 4a8373e7cfc6a09948a4073a7c5f5909047da936ebe7b6775abc86b00c5de0f2             3687 main/binary-arm64/Packages
+ c2ff3002d8471df383ca843493dadcef39eb9d1ff5790c06db30c6fc190ab3b1             1385 main/binary-arm64/Packages.gz
 SHA512:
- 1e87d0bca3308d0bf13903afa44fac2234e62cc63ed917391d8281925e72a2fb70af6d53d46b9927b671525afe6f0eed7095ca6cd9958b8805c1ae15ba5aad30             2442 main/binary-amd64/Packages
- a5c4d3b1bace3c028f180380f120e524b754e64bd534e7e80fd1360f30999e153ab2c88e7fd2afedf8c96f6adb9e5178f15fd77a3c0c0bcdc13f0d69937a5715              977 main/binary-amd64/Packages.gz
- 96095d8f1a3c58d0fb0cf8143fe3b903b3d1c671620741a286758e5e164292c53a58ba3376bcd0f6cec0a3922f79ac37a70f68c21ef06a6c51832eb2ae5cf831             2442 main/binary-arm64/Packages
- 7abd956ed7b2c2638eac8cf1eddcf372ebb2205318f02f24f30bdee31db6e4d4b86a33044018e23762a6000aa967237dd76f1ceb58a38b2953d2223f34125b38              975 main/binary-arm64/Packages.gz
+ 3beac2c82e25d3c495b2132ab96f231eb6586edd3058ddbf88758596964ffc7812446528c712c1be5a45a8f815316926cd65ac99c60ee4ca9f50fbc324e1628d             3687 main/binary-amd64/Packages
+ ba9ffc045985012c8bd3720128635130885210436db70f1511f9fda32a083bc97ebf806bf17cef8f74033e61aa1ec13794a3fd3b16e813e7abe6e13132169109             1391 main/binary-amd64/Packages.gz
+ e69667488272e949d3dbc42f52a938836bfeb2a92c862e7c0bd6c33f4943830fef0933becbad6fa4c6230b4d7fc39de79a4af79d21f08821485f78f31c45f912             3687 main/binary-arm64/Packages
+ 970fa72abc750d0613a282b0309b538b85bc85b8f900ac51d95462f6cbc04f3e2f477a1c1bd212239153f304c0c8281ace51c79b7835c112a901067143318508             1385 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQRpLlewipGwXfwE788pZ3m6NggNuQUCaxaIRBsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQKWd5ujYIDbmH8QD/W6H3qUYz2Fy6weAv+kwh
-ZAo9jluZdvDhBYtvpxx6hTgA/1eEsxeQdffXR9DwItyBTLFJg/Y+AGlJHYKpsIuN
-3BwA
-=3PBu
+iJEEARYKADkWIQRpLlewipGwXfwE788pZ3m6NggNuQUCazUcGRsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQKWd5ujYIDbkh3wD/WOi+WxK+3Baj3Q0MZ3oT
+z3x4Y3QRU0+893Er9ZWUtX4A/iXRG3rVP7MUds5dtwTzac+1ApvUVwMw4pTxmSZ4
+15UH
+=ZOtd
 -----END PGP SIGNATURE-----
